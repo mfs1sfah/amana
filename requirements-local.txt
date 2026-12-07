@@ -1,0 +1,4 @@
+# متطلبات updater.py فقط — تُشغَّل على جهازك ولا تُرفع إلى Vercel
+pdfplumber>=0.11
+requests>=2.31
+truststore>=0.9
